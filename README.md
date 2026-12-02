@@ -43,3 +43,5 @@ You can call SilentCMD without parameters if required (e.g. when double-clicking
     <value>arg1 arg2=xyz</value>
 </setting>
 ```
+
+<!-- last maintained: 2026-12-02 -->
